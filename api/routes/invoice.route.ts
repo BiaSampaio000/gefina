@@ -1,6 +1,6 @@
 import { Router } from 'express';
 
-import { findAllInvoices, findInvoicesById } from './invoice.service.ts';
+import { findAllInvoices, findInvoicesById } from '../services/invoice.service.ts';
 
 const router = Router();
 
